@@ -1,0 +1,7 @@
+﻿*.pkl
+results/
+
+py
+
+__pycache__/
+*.py[cod]
