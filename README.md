@@ -142,14 +142,16 @@ Pares de proteínas que compartilham ao menos uma via do KEGG têm similaridade 
 - Próximos passos: regularização com matrizes de similaridade entre fármacos e entre doenças, formas alternativas de calcular a perturbação na rede, uso de dados transcriptômicos e a análise estratificada citada acima.
 
 ## Estrutura do repositório
+
 em andamento
+
 ## Como reproduzir
 
 Pré-requisito: Python 3 <!-- PREENCHER: versão -->.
 
 ```bash
 git clone https://github.com/KleberNullPointer/CancerDrugRepo-IC.git
-
+```
 
 ## Uso de inteligência artificial
 
