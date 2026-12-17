@@ -160,15 +160,7 @@ Pré-requisito: Python 3 <!-- PREENCHER: versão -->.
 
 ```bash
 git clone https://github.com/KleberNullPointer/CancerDrugRepo-IC.git
-cd CancerDrugRepo-IC
-python -m venv .venv
-source .venv/bin/activate          # no Windows: .venv\Scripts\Activate.ps1
-pip install -r requirements.txt
 
-python pipeline/pipeline.py        # AJUSTAR: comando e argumentos reais
-```
-
-<!-- AJUSTAR: descreva como obter os dados, fixar a semente, escolher o k e onde os resultados são gravados -->
 
 ## Uso de inteligência artificial
 
